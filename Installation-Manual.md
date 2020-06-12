@@ -23,10 +23,6 @@
 
 ***
 
-### Restart Apache
-* systemctl restart apache2
-
-
 ### Install PHP 7.2
 
 * sudo add-apt-repository ppa:ondrej/php
@@ -41,6 +37,10 @@
 * sudo apt-get install libapache2-mod-php7.2
 * pear config-set php_ini /etc/php/7.2/apache2/php.ini
 * pecl config-set php_ini /etc/php/7.2/apache2/php.ini
+
+
+### Restart Apache
+* systemctl restart apache2
 
 ### Install MySQL phpMyAdmin
 
