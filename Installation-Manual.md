@@ -34,8 +34,7 @@
 * sudo apt-get install php7.2
 * sudo apt-cache search php7.2-*
 * sudo apt-get install php7.2-fpm
-* sudo apt-get install php7.2-mbstring php7.2-curl php7.2-json
-* php7.2-xml php7.2-mysql php7.2-zip
+* sudo apt-get install php7.2-mbstring php7.2-curl php7.2-json php7.2-xml php7.2-mysql php7.2-zip
 * sudo apt-get install php-pear php7.2-dev
 * sudo a2enmod proxy_fcgi setenvif
 * sudo a2enconf php7.2-fpm
