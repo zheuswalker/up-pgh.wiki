@@ -48,7 +48,8 @@
 * sudo apt-get install phpmyadmin
 
 ### Create Mysql User
-
+* sudo -i
+* mysql
 * CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';
 * GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'localhost';
 * FLUSH PRIVILEGES;
