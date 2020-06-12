@@ -58,7 +58,8 @@
 
 * cd to /var/www/html/
 * sudo apt-get install git
-* git remote set-url origin https://github.com/zheuswalker/up-pgh
+* git init
+* git remote add origin https://github.com/zheuswalker/up-pgh
 * git pull origin master
 
 ### Folder Configs
