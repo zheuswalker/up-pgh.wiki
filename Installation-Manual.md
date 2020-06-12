@@ -45,9 +45,9 @@
 ### Install MySQL phpMyAdmin
 
 * sudo apt-get install mysql-server mysql-client
-* sudo apt-get install phpmyadminCreate Mysql User
+* sudo apt-get install phpmyadmin
 
-### mysql
+### Create Mysql User
 
 * CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';
 * GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'localhost';
