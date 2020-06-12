@@ -1,0 +1,1 @@
+If any issue found or suggestions to this manual , file an issue and tag it with the appropriate labels. Pull request are available. 
