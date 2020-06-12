@@ -23,6 +23,10 @@
 
 ***
 
+### Restart Apache
+* systemctl restart apache2
+
+
 ### Install PHP 7.2
 
 * sudo add-apt-repository ppa:ondrej/php
