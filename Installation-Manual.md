@@ -76,8 +76,7 @@
 
 * go to http://206.189.87.169/phpmyadmin/
 * login as clay:zheuswalker17
-* export up-pgh table (check the output file after, check if all
-* procedures are exported too)
+* export up-pgh table (check the output file after, check if all procedures are exported too)
 * import to prod-server
 
 ### Making pusher a service
