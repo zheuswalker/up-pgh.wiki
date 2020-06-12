@@ -65,17 +65,38 @@
 ### Folder Configs
 
 * cd to /var/www/
-* chmod -R 775 /html
-* chmod -R 775 /html/storage/logs
-* chmod -R 775 /html/bootstrap
+* chmod -R 775 html
+* chmod -R 775 html/storage/logs
+* chmod -R 775 html/bootstrap
 * cd /var/www/html
 
 ### Project Config Variables
 
+* sudo apt install composer
 * composer update
-* Edit environment variables
+
+### Edit environment variables
 * nano .env
-* edit mysql credentials
+
+***
+
+* > `APP_NAME=Laravel`
+* > `APP_ENV=local`
+* > `APP_KEY=base64:zY4l/zSS2r0RuaSX5jjdx4n3QXzbGLSPlzhxLNszUX4=`
+* > `APP_DEBUG=true`
+* > `APP_URL=http://localhost`
+
+* > `LOG_CHANNEL=stack`
+
+* > `DB_CONNECTION=mysql`
+* > `DB_HOST=127.0.0.1`
+* > `DB_PORT=3306`
+* > `DB_DATABASE=databasename`
+* > `DB_USERNAME=username`
+* > `DB_PASSWORD=mysqlpassword`
+
+
+***
 
 ### Import Mysql
 
@@ -86,6 +107,9 @@
 
 ### Making pusher a service
 
-* navigate to /var/www/html
+* navigate to var/www/html/pusher_docker
+* git pull origin master
 * sudo apt-get install python
+* apt-get install docker
+* apt install docker-compose
 * python pusher_install.py
