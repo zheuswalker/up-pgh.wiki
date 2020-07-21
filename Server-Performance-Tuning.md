@@ -43,7 +43,6 @@ _Check if NodeJs is installed_ <br/>
 
 **Install NATIVEFIER**<br/>
 `npm install -g nativefier`<br/>
-
 `go to installation directory`<br/>
 `cd /home/Desktop/`<br/>
 `mkdir LifeLine `<br/>
