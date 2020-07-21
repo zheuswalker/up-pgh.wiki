@@ -51,7 +51,7 @@ _Check if NodeJs is installed_ <br/>
 **Create the Desktop App**<br/>
 `nativefier --name 'LifeLine' 'https://host'`
 
-* _--name is the a app name_ <br/>
+* _--name is the app name_ <br/>
 run `nativefier --help `for more info.
 
 After creating the native desktop app<br/>
