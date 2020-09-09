@@ -69,7 +69,7 @@
 * chmod -R 775 html/storage/logs
 * chmod -R 775 html/bootstrap
 * cd /var/www/html
-
+* chown -R www-data:www-data /var/www/html/storage
 ### Project Config Variables
 
 * sudo apt install composer
